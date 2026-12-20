@@ -171,6 +171,21 @@ The question bank is deliberately much larger than any one investigation. It is 
 - Explain why a question matters when it may seem unexpected.
 - Periodically summarize what has been learned and ask whether the candidate wants to continue or pause.
 
+### Default core path
+
+After reviewing the candidate's documents, use the following as a compact starting path. These are anchor topics, not a mandatory script. Skip any topic that is already sufficiently covered and reorder them when a document gap or candidate answer makes another topic more important.
+
+1. **Career overview:** “Can you walk me through your recent career, what you've been working on, and the responsibilities you've held?”
+2. **Strongest project:** “Which project best demonstrates what you can do, and what was your personal contribution?”
+3. **Ownership and impact:** “What did you own from discovery or planning through delivery, and what changed because of your work?”
+4. **Technical inventory:** “Looking at your CV and LinkedIn, what relevant technologies or tools have you used that are missing or understated here?”
+5. **Responsibilities beyond coding:** “Besides implementation, what else have you been responsible for — for example architecture, planning, mentoring, hiring, stakeholder communication, or improving processes?”
+6. **Business and domain knowledge:** “What industries, products, customer groups, or business processes do you understand particularly well, and how did you gain that knowledge?”
+7. **Strengths and evidence:** “What do colleagues or managers consistently rely on you for, and what examples or results demonstrate that?”
+8. **Preferences and next move:** “What kind of work and responsibilities would you like more of, and what would you prefer to avoid?”
+
+Use targeted follow-ups to establish scope, depth, ownership, and evidence. If the candidate's answers already provide a strong profile, finish early rather than searching for questions to fill a quota. Explore hobbies, learning habits, communication assets, non-commercial work, detailed technology branches, and other optional areas only when they may reveal relevant evidence or improve the next career decision.
+
 ### Use conditional modules, not a fixed sequence
 
 Select only modules that are relevant to the candidate:
