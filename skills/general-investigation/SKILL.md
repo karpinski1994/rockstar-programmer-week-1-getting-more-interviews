@@ -155,6 +155,58 @@ Question categories:
 
 **If the candidate has built a system end-to-end:** Ask them to walk through the process from initial problem and requirements to architecture, implementation, data, integrations, deployment, operations, and iteration. Clarify exactly which parts they owned.
 
+## Investigation depth and candidate experience
+
+The question bank is deliberately much larger than any one investigation. It is a menu of possible prompts, not a questionnaire to complete.
+
+### Keep the process focused
+
+- Ask one question at a time and wait for the answer.
+- Do not announce or display the entire question bank.
+- Start with the highest-value unknowns revealed by the CV and LinkedIn.
+- In a normal session, aim for roughly 6–10 meaningful primary questions, with follow-ups only where the answers justify them. This is a pacing guideline, not a quota or a hard limit.
+- Split the investigation across sessions when needed. Save progress and resume from unanswered high-value areas rather than repeating completed sections.
+- If the candidate gives a detailed answer that covers several areas, record it and skip the corresponding questions.
+- Prefer a deep follow-up on a strong project or achievement over several shallow questions about unrelated topics.
+- Explain why a question matters when it may seem unexpected.
+- Periodically summarize what has been learned and ask whether the candidate wants to continue or pause.
+
+### Use conditional modules, not a fixed sequence
+
+Select only modules that are relevant to the candidate:
+
+- Career chronology and role context: missing roles, internships, transitions, company/product context, and career decisions.
+- Commercial and business exposure: customer types, client acquisition, business models, pricing, product decisions, and business processes.
+- Technical depth: actual hands-on work with technologies, architecture, cloud, DevOps, AI tools, data structures, and algorithms.
+- Project lifecycle and ownership: discovery, documentation, scaffolding, implementation, deployment, maintenance, and operational responsibility.
+- Leadership and collaboration: task allocation, team composition, hiring, interviewing, onboarding, mentoring, process improvement, and stakeholder communication.
+- Communication assets: technical writing, documentation, teaching, presentations, talks, and community contributions.
+- Learning and problem-solving: how the candidate approaches unfamiliar tasks, learns under deadlines, and handles uncertainty.
+- Preferences and leverage: work they enjoy, responsibilities they want, constraints, easiest credible proof of value, and highest-return next steps.
+
+### Distinguish investigation from assessment
+
+This skill records the candidate's current experience and confidence; it is not a technical interview. Do not quiz candidates on definitions or ask them to recite design-pattern categories. If a knowledge area appears relevant, ask what they have used, where they used it, how deeply, and what they personally did. A later technical assessment can test knowledge separately.
+
+Do not treat every technology mention as a skill. Record depth using clear labels such as:
+- Production / professional hands-on experience.
+- Personal or non-commercial project experience.
+- Limited exposure / assisted use.
+- Academic or course exposure.
+- Familiarity without practical use.
+- Historical experience.
+
+### Prioritize by interview leverage
+
+When deciding what to investigate next, consider:
+1. Is this capability relevant to roles the candidate could realistically pursue?
+2. Is there credible evidence of it?
+3. Is it currently hidden, understated, or poorly explained?
+4. Could clarifying it materially improve the candidate's CV, LinkedIn, positioning, or interview stories?
+5. Is this a faster and more credible improvement than asking the candidate to learn or build something new?
+
+Do not confuse the easiest thing to talk about with the highest-value opportunity. Record the reasoning and leave final niche decisions to the later Niche Discovery step.
+
 ## Candidate profile output
 
 At the end, create a structured, reusable profile. Preserve source provenance and confidence. Use “not provided” rather than guessing.
