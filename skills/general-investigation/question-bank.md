@@ -192,3 +192,109 @@ Use these as needed after any answer:
 - Do not infer skill from a job title or from a technology appearing in a profile.
 - Do not turn hobbies or personal connections into forced career recommendations.
 - Avoid sensitive personal questions. Ask only about professional context and industry knowledge relevant to the investigation.
+
+
+## Additional prompts from the expanded call-transcript review
+
+These prompts add dimensions that were underrepresented in the initial bank. They remain conditional: select them only when the candidate's profile or previous answers make them relevant. Do not ask every prompt.
+
+### A. Career chronology and role context
+
+- Is there a role, company, internship, or period of work missing from your CV or LinkedIn?
+- During that internship or early role, did you do any programming or work relevant to software development?
+- When did you start programming, and how has your work changed since then?
+- What kind of company, product, and clients have you mainly worked with?
+- What does your current company build, and what do you personally contribute to it?
+- How did you find that role, and what made you decide to join?
+- Have you worked in an industry with specific regulatory, security, or operational constraints? What did that change about your work?
+- Have you been the person with particularly deep knowledge of a product or system? What responsibilities or risks came with that?
+
+### B. Commercial and business exposure
+
+- Have you contributed to decisions about a product's business model, pricing, customers, or future direction?
+- Have you helped identify customer problems or validate demand before development started?
+- What types of customers or clients have you worked with, and how did you interact with them?
+- Have you been involved in acquiring clients, preparing proposals, or maintaining client relationships?
+- Have you helped improve a business or operational process? What did you change and what was the result?
+- Have you participated in discussions about which solution would create the most value for the business?
+- If you have entrepreneurial experience, what did you personally own beyond building the technology?
+
+### C. Technical depth and current tooling
+
+- Which technologies from your CV or LinkedIn have you used hands-on, and which are only familiar to you?
+- For each important programming language, what have you built with it, how recently, and how independently?
+- Have you used generative AI or AI agents in development? Which tools and workflows, and what do you use them for?
+- Have you integrated an LLM or AI capability into an application? What did the integration involve?
+- Have you used AI coding assistants to learn unfamiliar technologies or complete work? How do you verify their output?
+- Which authentication and authorization approaches have you implemented?
+- Have you worked with service-to-service communication, caching, partitioning, sharding, or distributed systems? What was your practical involvement?
+- Have you used tools such as Sentry or other monitoring / error-tracking platforms? What did you use them to diagnose?
+- Have you personally written CI/CD pipelines, modified existing ones, or mainly used pipelines maintained by someone else?
+- Have you made decisions about which libraries or frameworks to introduce? What criteria did you use?
+- Have you worked with monorepos, project scaffolding, package publishing, or shared component libraries? What did you own?
+- Which cloud services have you used most, and which could you confidently work with again today?
+- If you could choose a stack for a new project, what would you choose and why? Treat this as a preference and reasoning question, not proof of proficiency.
+
+### D. Project lifecycle and ownership
+
+- Were you involved in documenting the project or forming technical, functional, or business requirements?
+- Who led the architecture or solution-design discussions, and what was your contribution?
+- Were you involved in planning a migration or changing the technology stack? Who designed the process, and what did you own?
+- Did you take responsibility for project setup, scaffolding, documentation, CI/CD, deployment, and maintenance, or were those handled by other people?
+- How many users, customers, or internal teams used the system?
+- What was the scope of the system, and what happened after the initial release?
+- Did you automate deployment or other operational tasks? What did the automation replace or improve?
+- Can you describe a project where you were involved from the initial business problem through production and maintenance?
+
+### E. Leadership, teamwork, and communication
+
+- How many people were on the team, and what was the mix of experience levels?
+- Did you influence task assignment or help decide who worked on what?
+- Have you estimated team capacity or helped determine what was needed to deliver a project on time?
+- How did you assess candidates when interviewing or recruiting? What did you look for?
+- What did your onboarding or mentoring process look like from the first interaction to independent work?
+- Have you introduced or improved a company or engineering process? What prompted the change?
+- Have you written internal documentation, technical proposals, business requirements, or sales-supporting material?
+- Have you presented sprint results, technical decisions, new tools, or project outcomes to a team or wider organization?
+- Have you taught, mentored, or supported people over an extended period? What did they become able to do?
+- How do you prefer to collaborate: mostly independently, through focused team interaction, or through frequent pair work and discussion? What environment helps you perform best?
+
+### F. Learning and problem-solving
+
+- When you receive a task you have never done before, how do you decide where to start?
+- How do you proceed when there is a deadline, the technology is unfamiliar, and nobody is immediately available to help?
+- How do you decide when to research, experiment, ask for help, or write down a plan?
+- Do you usually learn best through reading, videos, theory, experimentation, building, or a combination?
+- Are there people or resources you regularly follow to learn? What do you take from them?
+- What are you learning right now, and what prompted you to choose it?
+- Is there a technical area you would want to refresh before discussing it in an interview?
+
+### G. Preferences and interview leverage
+
+- Which responsibilities do you currently have, and which of them do you actually enjoy?
+- Would you prefer to spend more time coding, leading, designing architecture, or working with business and product stakeholders?
+- Which tasks do you enjoy enough that you would happily keep doing them for years?
+- What kind of work would you choose if income and opportunity were not constraints?
+- What would you rule out because it would take too much effort, conflict with your preferences, or offer too little return?
+- What is the easiest credible way for you to demonstrate high value to a potential employer?
+- Which improvement would create the biggest return on your time right now?
+- What is the most important thing you want to change about your current career situation, and by when?
+- What kind of role or work arrangement would make that change worthwhile?
+
+### H. Optional evidence and visibility assets
+
+- Do you have a portfolio or public examples of work that you are comfortable sharing?
+- Have you received written recommendations, testimonials, or feedback that could be used as evidence?
+- Have you created technical articles, tutorials, talks, videos, or other educational material?
+- Have you participated in a hackathon, competition, or community project? What did you contribute, and is there evidence of the result?
+- Have you built a community or helped other people learn or connect? What was your role and what came from it?
+
+## Handling sensitive or low-priority prompts
+
+Some questions in the source transcripts were tied to an individual candidate's situation and should not become default prompts:
+- Questions about why someone survived layoffs, whether an employer might retain them, or whether they are a single point of failure should be reframed as neutral questions about role context, organizational dependence, and transferable responsibilities. Never imply that job security is guaranteed.
+- Questions about family members, spouses, or friends should be reframed around the candidate's own industry knowledge and exposure. Do not ask for private details about those people.
+- Questions about investing, crypto, hobbies, or childhood interests should be asked only when the candidate raises them or they plausibly reveal relevant domain knowledge.
+- Questions about public speaking, camera comfort, vlogging, or social media should be optional; they are not prerequisites for a strong engineering career.
+- Questions about exact working hours should be asked only when scheduling, availability, or role constraints make them relevant.
+- Questions about LeetCode, algorithms, data structures, math, or design-pattern definitions belong in a separate technical assessment unless the candidate's practical experience needs clarification.
